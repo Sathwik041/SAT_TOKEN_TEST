@@ -13,8 +13,10 @@ This project implements an ERC721 token named "SAT_TOKEN" (SAT) with URI storage
 To set up the project, install the necessary dependencies:
 
 ```shell
-npm install
+npx hardhat --init
 ```
+##Deployment
+npx hardhat run <deployscipt> --network monadTestnet
 
 ## Running Tests
 
