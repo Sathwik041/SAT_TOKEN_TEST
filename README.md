@@ -15,8 +15,11 @@ To set up the project, install the necessary dependencies:
 ```shell
 npx hardhat --init
 ```
-##Deployment
-npx hardhat run <deployscipt> --network monadTestnet
+##Deploy the contract using:
+
+```shell
+npx hardhat run <deployscript> --network monadTestnet
+```
 
 ## Running Tests
 
@@ -31,6 +34,13 @@ To generate a test coverage report:
 ```shell
 npx hardhat coverage
 ```
+
+##Upon Successful completion of all tests
+<img width="891" height="646" alt="image" src="https://github.com/user-attachments/assets/a3ce0bb5-65a5-442b-8fbf-30603511e38a" />
+
+<img width="1250" height="696" alt="image" src="https://github.com/user-attachments/assets/c1d131b6-43f9-4184-a2a8-6d5e9ae4ed09" />
+
+
 
 ## Test Coverage
 
