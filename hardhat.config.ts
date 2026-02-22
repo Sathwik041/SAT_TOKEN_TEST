@@ -4,7 +4,7 @@ import * as dotenv from "dotenv";
 
 dotenv.config();
 
-const PRIVATE_KEY = "0x4853f065fa2eef4fe48de506bf2d828e9dacfbbdf2884bbdc4bed3354ac64ad3";
+const PRIVATE_KEY = "";
 
 
 const config: HardhatUserConfig = {
